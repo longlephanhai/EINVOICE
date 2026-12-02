@@ -2,4 +2,4 @@ allowBuilds:
   '@parcel/watcher': false
   unrs-resolver: false
   '@nestjs/core': false
-  nx: set this to true or false
+  nx: false
